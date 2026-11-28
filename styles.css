@@ -9,7 +9,7 @@
   --serif: "Cormorant Garamond", Georgia, serif;
   --script: "Great Vibes", cursive;
   --sans: "Montserrat", system-ui, sans-serif;
-  --deva: "Tiro Devanagari Hindi", serif;
+  --deva: "Nepali Digits", "Tiro Devanagari Hindi", serif;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -452,9 +452,9 @@ img { display: block; max-width: 100%; }
 
 /* Nepali: Devanagari-first fonts, and no letter-spacing or capitals (they break Devanagari conjuncts) */
 html[lang="ne"] {
-  --serif: "Tiro Devanagari Hindi", "Cormorant Garamond", Georgia, serif;
-  --script: "Tiro Devanagari Hindi", serif;
-  --sans: "Tiro Devanagari Hindi", "Montserrat", sans-serif;
+  --serif: "Nepali Digits", "Tiro Devanagari Hindi", "Cormorant Garamond", Georgia, serif;
+  --script: "Nepali Digits", "Tiro Devanagari Hindi", serif;
+  --sans: "Nepali Digits", "Tiro Devanagari Hindi", "Montserrat", sans-serif;
 }
 html[lang="ne"] :is(.eyebrow, .btn, .date-line, .bd-side, .bd-main small, .countdown small, .role, .cal-grid .dow,
   .names, .hashtag, .qr-card small, .back-link, .lang-toggle button, .checkbox-field, .music-credit) {

@@ -42,7 +42,7 @@ window.WEDDING = {
     title: "Wedding Ceremony",
     subtitle: "शुभ विवाह संस्कार",
     description: "The sacred Vedic Vivaha ceremony joining two souls and two families in eternal love and commitment.",
-    nepaliDate: "मंसिर २०, २०८३",
+    nepaliDate: "मंसिर १९, २०८३",
     start: "2026-12-05T10:00:00+05:45",
     end: "2026-12-05T14:00:00+05:45", // used for calendar invites only
     weekday: "Saturday",
